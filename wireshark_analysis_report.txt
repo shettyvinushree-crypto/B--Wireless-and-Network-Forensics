@@ -1,0 +1,11 @@
+WIRESHARK NETWORK FORENSIC ANALYSIS
+Total Packets: 90
+
+Protocol Summary:
+TLSv1.2: 6
+TCP: 4
+ARP: 44
+QUIC: 24
+UDP: 12
+
+ARP Packets: 44
